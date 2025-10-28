@@ -1,0 +1,14 @@
+{
+  "classes": [
+    "AddLayer",
+    "AddMarker",
+    "AddVector",
+    "AddWMS",
+    "Cartography",
+    "Draw",
+    "Move",
+    "MoveToExtent",
+    "ZoomIn",
+    "ZoomOut"
+  ]
+}

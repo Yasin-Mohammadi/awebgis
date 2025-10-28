@@ -1,0 +1,8 @@
+{"input": "I'd like to zoom out by 2 levels", "label": "ZoomOut"}
+{"input": "Show the seismic activity map from WMS URL https://seismic.activity/wms", "label": "AddWMS"}
+{"input": "Load the point vector using point_zones_NY_kpn.kml!", "label": "AddVector"}
+{"input": "Add marker 'University' at location -73.1888, 122.889!", "label": "AddMarker"}
+{"input": "Label the coordinates 45.8150, 15.9819 as 'Plitvice Lakes'!", "label": "AddMarker"}
+{"input": "Set map bounds from 62.2585, -120.3652 to 63.8833, -3.3906.", "label": "MoveToExtent"}
+{"input": "Put 'Park' on the map at 75.0208, 78.5774!", "label": "AddMarker"}
+{"input": "Switch to the OpenMallMap layer for retail therapy.", "label": "AddLayer"}
