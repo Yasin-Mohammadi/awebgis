@@ -25,3 +25,6 @@ app/public/models/awebgis/*
 *.njsproj
 *.sln
 *.sw?
+.ipynb_checkpoints
+
+t5_multi_final.onnx

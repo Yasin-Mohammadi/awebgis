@@ -45,8 +45,9 @@ npm run dev
 
 ## 🔍 Model Access
 
-The fine-tuned T5-small model is available on Hugging Face:
+The fine-tuned T5-small models are available on Hugging Face:
 👉 [https://huggingface.co/mahdin75/awebgis](https://huggingface.co/mahdin75/awebgis)
+👉 [https://huggingface.co/Yasin2552/awebgis-t5-multi](https://huggingface.co/Yasin2552/awebgis-t5-multi/)
 
 ---
 
